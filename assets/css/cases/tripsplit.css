@@ -512,3 +512,5 @@ body{background:linear-gradient(180deg,#eef6f3 0%,#f7fbf9 22%,#eef6f3 100%)}
 
 /* The cover phones use the same foreground as the standalone screens. */
 .case-cover .phone { color: #153936; }
+/* TripSplit cover provides its own clearance below the floating navigation. */
+body.case-page > main.case-root { padding-top: 0; }
