@@ -131,3 +131,8 @@ button:disabled { cursor:wait; opacity:.65; }
  .hero-actions a { width:100%; justify-content:center; }
 }
 @media(prefers-reduced-motion:reduce) { *,*::before,*::after { transition:none !important; } }
+
+/* Keep chapter navigation outside the clipped case-study artwork. */
+body.case-page > .page-tools { margin-top: 90px; }
+body.case-page > .page-tools ~ main { padding-top: 0; }
+[data-reading-section] { scroll-margin-top: 165px; }
