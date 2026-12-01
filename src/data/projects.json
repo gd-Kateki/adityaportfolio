@@ -8,7 +8,7 @@
       "Itinerary planning",
       "Expense splitting"
     ],
-    "description": "A group travel and expense management app bringing itineraries, voting, and bill splitting into one shared workspace.",
+    "description": "Travelers can check the next stop, vote on a group activity, and see their share of an expense in one trip view.",
     "url": "tripsplit.html",
     "visual": "tripsplit",
     "year": "2026",
@@ -40,7 +40,7 @@
       "Unity",
       "Systems design"
     ],
-    "description": "An Egyptian mythology roguelite prototype exploring combat, branching rooms, and a narrative-driven progression loop.",
+    "description": "Players fight through branching temple rooms. I designed the combat and progression loop around their route through the temple.",
     "url": "curse-of-osiris.html",
     "image": "assets/images/thumbnails/osiris.webp",
     "year": "Personal project",
@@ -56,7 +56,7 @@
       "Product design",
       "Design systems"
     ],
-    "description": "A seller portal redesign that connects inventory, earnings, and shipping across 12 high-fidelity screens.",
+    "description": "Sellers can follow an order from the dashboard to its shipping details and check inventory and earnings in the same portal.",
     "url": "eCommerce_Dashboard_Portal.html",
     "image": "assets/images/thumbnails/dashboard.webp",
     "year": "2026",
@@ -105,7 +105,7 @@
       "Player flow",
       "Spatial design"
     ],
-    "description": "A Phasmophobia-inspired map balancing escape routes, choke points, and escalating tension from home to workshop.",
+    "description": "I mapped escape routes and choke points between the house and workshop to control where players feel exposed during a ghost investigation.",
     "url": "blackwood-lane.html",
     "image": "assets/images/thumbnails/blackwood.webp",
     "year": "Personal project",

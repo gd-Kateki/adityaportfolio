@@ -136,3 +136,12 @@ button:disabled { cursor:wait; opacity:.65; }
 body.case-page > .page-tools { margin-top: 90px; }
 body.case-page > .page-tools ~ main { padding-top: 0; }
 [data-reading-section] { scroll-margin-top: 165px; }
+
+.project-decision {box-sizing:border-box;max-width:76ch;margin:20px 0 26px;padding:18px 22px;border-left:3px solid currentColor;background:rgba(128,128,128,.08);text-align:left}
+.project-decision h3 {margin:0 0 8px;font-size:1.12rem;line-height:1.35;color:inherit}
+.project-decision p {margin:0 0 8px;font-size:1rem;line-height:1.6;color:inherit}
+.project-decision a {color:inherit;text-decoration:underline;text-underline-offset:3px}
+.project-route {display:grid;grid-template-columns:repeat(auto-fit,minmax(125px,1fr));gap:12px;padding:0;list-style:none;counter-reset:waypoint}
+.project-route li {counter-increment:waypoint;font-size:.9rem;line-height:1.45}
+.project-route b {display:block}
+.project-route b::before {content:counter(waypoint) ". "}
