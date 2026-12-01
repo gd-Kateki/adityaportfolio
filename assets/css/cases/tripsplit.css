@@ -514,3 +514,22 @@ body{background:linear-gradient(180deg,#eef6f3 0%,#f7fbf9 22%,#eef6f3 100%)}
 .case-cover .phone { color: #153936; }
 /* TripSplit cover provides its own clearance below the floating navigation. */
 body.case-page > main.case-root { padding-top: 0; }
+
+body.case-page { margin: 0; }
+body.case-page > main.case-root { width: min(100%, 1440px); box-sizing: border-box; }
+
+
+@media (max-width: 760px) {
+  .case-root :is(.case-section-split,.case-cards-3,.case-steps,.case-recruit,.case-persona,.case-persona-items,.case-interview-columns,.case-probes ul,.case-analysis-flow,.case-ia,.case-journeys,.case-why-grid,.case-evolution,.case-system-grid,.case-feature-layout,.case-gallery,.case-reflection-grid,.case-brief-grid,.case-scenario-strip,.case-research-two,.case-research-question-row,.case-evidence-grid,.case-iteration-visuals,.case-annotation-grid) {
+    grid-template-columns: minmax(0,1fr);
+    gap: 18px;
+  }
+  .case-root .case-stat-grid,.case-root .case-swatches {grid-template-columns: repeat(2,minmax(0,1fr));}
+  .case-explain,.case-bottom {flex-direction:column;align-items:flex-start;}
+  .case-root .case-feature-layout {min-height:0;padding-block:24px;}
+  .case-feature-layout > *,.case-section-split > * {min-width:0;}
+  .case-root .case-gallery .screen-wrap,.case-root .case-section .phone,.case-section .case-live-phone {width:100%;max-width:390px;min-width:0;box-sizing:border-box;margin-inline:auto;}
+  .case-section .case-feature-copy {grid-column:1;grid-row:auto;}
+  .case-root .case-feature-layout > .phone {grid-column:1;grid-row:auto;}
+  .case-bottom {padding:24px;gap:10px;}
+}

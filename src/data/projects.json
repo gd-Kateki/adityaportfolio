@@ -1,6 +1,9 @@
 [
   {
     "id": "tripsplit",
+    "relatedProject": "cafe",
+    "relatedReason": "Compare shared-bill flows",
+    "contribution": "UI/UX concept · Group planning, voting and shared expenses",
     "title": "TripSplit",
     "discipline": "uiux",
     "category": "Mobile UX",
@@ -17,6 +20,9 @@
   },
   {
     "id": "novelnest",
+    "relatedProject": "dashboard",
+    "relatedReason": "Explore another role-based interface",
+    "contribution": "End-to-end UI/UX design · Reader and author flows across 16 screens",
     "title": "NovelNest",
     "discipline": "uiux",
     "category": "Mobile UX",
@@ -33,6 +39,9 @@
   },
   {
     "id": "osiris",
+    "relatedProject": "blackwood",
+    "relatedReason": "Explore another level layout",
+    "contribution": "Personal Unity prototype · Room layouts, progression and reactive dialogue",
     "title": "Curse of Osiris",
     "discipline": "game",
     "category": "Game & level design",
@@ -49,6 +58,9 @@
   },
   {
     "id": "dashboard",
+    "relatedProject": "novelnest",
+    "relatedReason": "Compare two role-based interfaces",
+    "contribution": "Seller portal redesign · Inventory, order management and earnings screens",
     "title": "eCommerce Dashboard",
     "discipline": "uiux",
     "category": "Web & B2B",
@@ -65,6 +77,9 @@
   },
   {
     "id": "dreams",
+    "relatedProject": "blackwood",
+    "relatedReason": "Explore tension through level design",
+    "contribution": "Personal Unreal Engine project · Environment art and narrative design",
     "title": "Deep Into Dreams",
     "discipline": "game",
     "category": "Narrative & environment",
@@ -81,6 +96,9 @@
   },
   {
     "id": "standrews",
+    "relatedProject": "ets2",
+    "relatedReason": "Explore another website audit",
+    "contribution": "UX audit and redesign proposal · Navigation and student information architecture",
     "title": "St. Andrew's College",
     "discipline": "uiux",
     "category": "UX audit",
@@ -98,6 +116,9 @@
   },
   {
     "id": "blackwood",
+    "relatedProject": "osiris",
+    "relatedReason": "Explore combat-room design",
+    "contribution": "Solo level concept · Floor plan, escape routes and environment blockout",
     "title": "742 Blackwood Lane",
     "discipline": "game",
     "category": "Level design",
@@ -114,6 +135,9 @@
   },
   {
     "id": "ets2",
+    "relatedProject": "standrews",
+    "relatedReason": "Explore an audit-led redesign",
+    "contribution": "Heuristic evaluation · Purchase journey, navigation and mobile usability",
     "title": "Euro Truck Simulator 2",
     "discipline": "uiux",
     "category": "UX audit",
@@ -130,6 +154,8 @@
   },
   {
     "id": "cafe",
+    "relatedProject": "tripsplit",
+    "relatedReason": "Explore another shared-expense flow",
     "title": "Cozy Cafe Self-Order",
     "discipline": "uiux",
     "category": "Mobile UX",

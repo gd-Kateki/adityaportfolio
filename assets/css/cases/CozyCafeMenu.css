@@ -420,3 +420,8 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #bb
 }
 @media(max-width:420px){.hero-art{padding:14px;min-height:540px}.hero-phone-mount{height:476px;width:270px}.hero-phone-mount .hero-live-phone{transform:scale(.69)}.hero-project-meta strong{font-size:23px}.hero-project-meta span{font-size:9px}.case-hero h1{font-size:43px}.hero-primary,.hero-secondary{font-size:12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#screen-library .int-frame[hidden] { display: none; }
+.split-notes { margin: 1rem 0; padding-inline-start: 1.4rem; max-width: 68ch; }
+.split-notes li { margin-block: .6rem; line-height: 1.6; }
+
